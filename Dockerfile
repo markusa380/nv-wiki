@@ -1,4 +1,4 @@
-FROM mediawiki:1.45.10
+FROM mediawiki:1.47.2
 
 RUN apt-get update && \
   apt-get install -y curl unzip && \
@@ -12,7 +12,6 @@ RUN mv /var/www/html/extensions/Contributionscores /var/www/html/extensions/Cont
 RUN mv /var/www/html/extensions/Discordauth /var/www/html/extensions/DiscordAuth
 RUN mv /var/www/html/extensions/Hitcounters /var/www/html/extensions/HitCounters
 RUN mv /var/www/html/extensions/Pluggableauth /var/www/html/extensions/PluggableAuth
-RUN mv /var/www/html/extensions/Templatestyles /var/www/html/extensions/TemplateStyles
 RUN mv /var/www/html/extensions/Uploadwizard /var/www/html/extensions/UploadWizard
 RUN mv /var/www/html/extensions/Wsoauth /var/www/html/extensions/WSOAuth
 
