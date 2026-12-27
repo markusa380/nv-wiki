@@ -200,6 +200,10 @@ $wgUploadWizardConfig = [
 $wgUseInstantCommons = true;
 $wgUploadNavigationUrl = '/wiki/index.php/Special:UploadWizard';
 
+# MediaWiki 1.47 renders pages with Parsoid by default. Semantic MediaWiki needs
+# its data rebuilt (rebuildData) after that change, so it is a separate step.
+$wgUseParsoidParser = false;
+
 # End of automatically generated settings.
 # Add more configuration options below.
 
